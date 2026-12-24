@@ -1,0 +1,173 @@
+{
+ "test_photos": 10000,
+ "accuracy_all": 0.9255,
+ "accuracy_logistic_regression": 0.8304,
+ "confidence_cutoff": 0.8032028675079346,
+ "share_sorted_automatically": 0.8512,
+ "accuracy_sorted_automatically": 0.9729793233082706,
+ "accuracy_if_model_guessed_the_rest": 0.6538978494623656,
+ "category": {
+  "T-shirt": {
+   "accuracy": 0.891,
+   "sent_to_person": 0.251
+  },
+  "Trousers": {
+   "accuracy": 0.986,
+   "sent_to_person": 0.027
+  },
+  "Pullover": {
+   "accuracy": 0.889,
+   "sent_to_person": 0.207
+  },
+  "Dress": {
+   "accuracy": 0.931,
+   "sent_to_person": 0.157
+  },
+  "Coat": {
+   "accuracy": 0.906,
+   "sent_to_person": 0.258
+  },
+  "Sandal": {
+   "accuracy": 0.981,
+   "sent_to_person": 0.037
+  },
+  "Shirt": {
+   "accuracy": 0.743,
+   "sent_to_person": 0.407
+  },
+  "Trainer": {
+   "accuracy": 0.975,
+   "sent_to_person": 0.064
+  },
+  "Bag": {
+   "accuracy": 0.986,
+   "sent_to_person": 0.034
+  },
+  "Ankle boot": {
+   "accuracy": 0.967,
+   "sent_to_person": 0.046
+  }
+ },
+ "confusion": [
+  [
+   891,
+   0,
+   17,
+   12,
+   1,
+   2,
+   74,
+   1,
+   2,
+   0
+  ],
+  [
+   1,
+   986,
+   1,
+   9,
+   2,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   13,
+   1,
+   889,
+   7,
+   44,
+   0,
+   46,
+   0,
+   0,
+   0
+  ],
+  [
+   8,
+   3,
+   8,
+   931,
+   27,
+   0,
+   22,
+   0,
+   1,
+   0
+  ],
+  [
+   1,
+   1,
+   38,
+   17,
+   906,
+   0,
+   37,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   981,
+   0,
+   13,
+   0,
+   6
+  ],
+  [
+   113,
+   1,
+   49,
+   20,
+   70,
+   0,
+   743,
+   0,
+   4,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   7,
+   0,
+   975,
+   0,
+   18
+  ],
+  [
+   2,
+   1,
+   0,
+   1,
+   2,
+   3,
+   2,
+   1,
+   986,
+   2
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   0,
+   28,
+   0,
+   967
+  ]
+ ]
+}
